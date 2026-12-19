@@ -193,7 +193,7 @@ point_on_plane(const Eigen::Matrix<T, 3, 1>& point,
 }
 
 template<typename T>
-static Eigen::Matrix<T, 2, 1>
+Eigen::Matrix<T, 2, 1>
 point_on_edge(const Eigen::Matrix<T, 2, 1>& p, const Eigen::Matrix<T, 2, 1>& e0, const Eigen::Matrix<T, 2, 1>& e1)
 {
     Eigen::Matrix<T, 2, 1> e = (e1 - e0);
@@ -213,7 +213,7 @@ point_on_edge(const Eigen::Matrix<T, 2, 1>& p, const Eigen::Matrix<T, 2, 1>& e0,
 
 // Ericson, Real-Time Collision Detection
 template<typename T>
-static Eigen::Matrix<T, 3, 1>
+Eigen::Matrix<T, 3, 1>
 point_on_edge(const Eigen::Matrix<T, 3, 1>& point, const Eigen::Matrix<T, 3, 1>& p1, const Eigen::Matrix<T, 3, 1>& p2)
 {
     Eigen::Matrix<T, 3, 1> ab = p2 - p1;
@@ -241,7 +241,7 @@ point_on_edge(const Eigen::Matrix<T, 3, 1>& point, const Eigen::Matrix<T, 3, 1>&
 }
 
 template<typename T>
-static Eigen::Matrix<T, 3, 1>
+Eigen::Matrix<T, 3, 1>
 edge_to_edge(const Eigen::Matrix<T, 3, 1>& p0,
              const Eigen::Matrix<T, 3, 1>& p1,
              const Eigen::Matrix<T, 3, 1>& q0,
